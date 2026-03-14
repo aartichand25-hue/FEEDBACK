@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+    background-color: rgb(46, 184, 212);
+    font-size: 50px
+}
+
+.card,input{
+    padding: 19px;
+    margin: 40px;
+}
+
+h1{
+    color: rgb(46, 30, 213);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+}
+
+button{
+    padding: 20px;}
